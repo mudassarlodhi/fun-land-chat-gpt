@@ -8,6 +8,11 @@ const app = express();
 app.get("/", (req: Request, res: Response) => {
   res.send("Hello World");
 });
+app.get("/api/hello", (req: Request, res: Response) => {
+  res.send({
+    message: "Hello World",
+  });
+});
 
 app.listen(port, () => {
   console.log(`App is listening on port ${port}`);
