@@ -10,7 +10,9 @@ function App() {
       .then((data) => setMessage(data.message));
   }, []);
 
-  return <p>Messages: {message}</p>;
+  return (
+    <p className="font-bold p-4 text-3xl text-red-500">Messages: {message}</p>
+  );
 }
 
 export default App;
