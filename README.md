@@ -1,15 +1,35 @@
-# my-app
+# Fun Land Chatgpt
 
-To install dependencies:
+Monorepo with React (client) and Node.js (server), run together using concurrently.
 
-```bash
-bun install
-```
+## Setup
 
-To run:
+In root folder, packages/client and packages/server all three places run
 
 ```bash
-bun run index.ts
+npm install
 ```
 
-This project was created using `bun init` in bun v1.2.9. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
+## Environment
+
+Create `server/.env`:
+
+```env
+OPENAI_API_KEY=your_api_key_here
+```
+
+## Run
+
+From root:
+
+```bash
+npm run dev
+```
+
+```
+
+```
+
+```
+
+```
